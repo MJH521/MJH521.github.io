@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horsejack! | Michael Hoffmann</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h2>Michael Hoffmann</h2>
+            <div>
+                <a href="../index.html#home">Home</a>
+                <a href="../index.html#about">About</a>
+                <a href="../index.html#journey">College Projects</a>
+                <a href="../index.html#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="project-page">
+        <section class="project-detail-intro">
+            <p class="subtitle">2D GAME DEVELOPMENT • FALL 2026</p>
+            <h1>Horsejack!</h1>
+            <p class="project-meta">Unity • C#</p>
+            <p class="project-lead">Eliminate your opponents and last to the end in this horse race themed card game!</p>
+            <a class="button" href="https://mjh521.itch.io/horsejack" target="_blank" rel="noopener noreferrer">
+                Play Horsejack! ↗
+            </a>
+        </section>
+
+        <section class="project-detail-section">
+            <h2>Project Overview</h2>
+            <p>
+                The goal of this game is to eliminate the other players by forcing them to discard their cards and being the last player remaining with cards to win.
+                Each player is given cards numbered 1-7, and whenever a player places a card, that number on the card adds to the shared total in the middle of the board.
+                When a player calls "Stop the Race!", they are accusing the previous player of potentially making the shared total go above the target score.
+                If the shared total exceeds the target score, then the player accused must discard a card. If not, then the one who called "Stop the Race!" must discard a card.
+                This game is all about strategic decision making on when you think it's a good time to stop the race, but the CPU players are also programmed to make their own decisions and actions based on their personalities.
+                More information and specifics on the rules and CPU personalities can be found in the game.
+            </p>
+        </section>
+
+        <section class="project-detail-section">
+        <h2>My Contributions</h2>
+        <p>
+            My main contribution was turning an original tabletop game ruleset that was made for a previous class project into code that keeps track of whose turn it is, which cards each player owns, and which cards they've already played.
+            That distinction matters because a card played this round can come back to your hand, while a discarded card stays out of play until you recover it.
+            I programmed the "Stop the Race!" sequence to reveal the face-down cards, add up their values, and compare the total with the target score.
+            The game then determines who needs to discard or recover a card.
+            If a player loses their last card, they're eliminated and the game skips them in future turns.
+            If the caller hits the exact target while still owning all seven cards, the game rewards that player a "Horsejack!" and gives them the win immediately since they cannot recover a card they never lost.
+            This event is very rare, but an incredible moment if a player manages to pull it off.
+            I also programmed three CPU opponents, each with a randomly assigned personality that lasts for the entire match.
+            For example, a High Roller is more likely to play high cards and discard low ones, but every eligible card still has a chance of being chosen.
+            A separate trait determines how quickly each opponent becomes more willing to call "Stop the Race!" as it plays cards.
+            Players can look for patterns during the match and see each opponent's personality at the end of the game.
+            To make the game easier to follow, I added an opening sequence that flashes the player panels in turn order and used different flash colors for events like discarding a card or winning.
+            I also built a pause menu so players can look up the rules and resume from the same point.
+            Overall, I'm pretty proud of how this digital version turned out, and how the program handles all of the calculations, target score changes, and CPU decisions.
+            This is very convenient for the players compared to normally playing it tabletop, as originally, calculations had to be handled by the players during every round.
+        </p>
+        </section>
+
+        <section class="project-detail-section">
+            <h2>Gameplay and Showcase</h2>
+            
+        <div class="project-gallery project-gallery--stacked">
+            <figure>
+                <a href="../img/horsejack/horsejackgameplay.gif" target="_blank" rel="noopener noreferrer">
+                    <img
+                        src="../img/horsejack/horsejackgameplay.gif"
+                        alt="Horsejack gameplay showcase including turn progression, card usage and discarding."
+                        width="800"
+                        height="453"
+                        loading="lazy"
+                        decoding="async">
+                </a>
+                <figcaption>Gameplay: Turn progression, actions, and stop the race results. Placing and discarding cards showcased, colored flashing indicates which players are affected.</figcaption>
+            </figure>
+            
+            <figure>
+                <a href="../img/horsejack/horsejackunitypreview.gif" target="_blank" rel="noopener noreferrer">
+                    <img
+                        src="../img/horsejack/horsejackunitypreview.gif"
+                        alt="The Unity editor displays the console messages with how the CPU players work behind the scenes."
+                        width="800"
+                        height="229"
+                        loading="lazy"
+                        decoding="async">
+                </a>
+                <figcaption>Development showcase in the Unity editor: CPU personalities, with incrimental stop the race chance percentage increasing per turn based on their personalities.
+                </figcaption>
+            </figure>
+        </div>
+        </section>
+
+        <section class="project-detail-section">
+            <h2>Team &amp; Credits</h2>
+            <p>The Unity adaptation of this card game was entirely developed by me based on the tabletop version I worked on in a group from a previous class. 
+                The only assets that are not made by me are the horse cards, which I borrowed from the tabletop version.
+                All other visual assets in the game were just made using colored panels in Unity.
+                Credits to the original tabletop card game concept from my previous class group project are down below:
+            <ul class="project-credits">
+                <li><strong>Michael Hoffmann</strong> — Unity Adaptation | Original Concept, Design, and Ruleset</li>
+                <li><strong>Adrian Cal</strong> — Card Artwork | Original Concept, Design, and Ruleset</li>
+                <li><strong>Breana Koester</strong> — Original Concept, Design, and Ruleset</li>
+                <li><strong>Colton Love</strong> — Original Concept, Design, and Ruleset</li>
+            </ul>
+            </p>
+        </section>
+        <a class="button" href="../index.html#journey">← Back to College Projects</a>
+    </main>
+
+    <footer><p>© 2026 Michael Hoffmann</p></footer>
+    <script src="../JS/gallery-viewer.js"></script>
+</body>
+</html>
